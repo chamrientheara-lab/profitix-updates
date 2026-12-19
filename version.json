@@ -1,6 +1,6 @@
 {
-  "version": "1.0.1",
-  "download_url": "https://github.com/chamrientheara-lab/profitix-updates/releases/download/V1.0.1/Profitix_AutoTrading.exe",
-  "sha256": "e1e65dff3d730108b28e8e58b2f3e59f40ff7116ab05734be74d7ea5319a97fb",
-  "notes": "v1.0.1: Light Activation UI, License Details & In-App Renewal, Remote Revoke & Auto-Renew, TradingView Webhook Setup Modal"
+  "version": "1.0.2",
+  "download_url": "https://github.com/chamrientheara-lab/profitix-updates/releases/download/V1.0.2/Profitix_AutoTrading.exe",
+  "sha256": "66f5623db787569f3da7328f69a2b0a2b312f06610fb1c8030c3366b89a93528",
+  "notes": "Profitix v1.0.2 update"
 }
